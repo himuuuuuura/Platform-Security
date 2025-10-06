@@ -1,0 +1,1194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Platform Security - BSIT2D Group 3</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="min-h-screen bg-gradient-to-br from-blue-50 via-white to-purple-50">
+
+    <div class="bg-gradient-to-r from-blue-600 to-purple-600 text-white py-16 px-4">
+        <div class="max-w-6xl mx-auto text-center">
+            <svg class="w-20 h-20 mx-auto mb-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+            </svg>
+            <h1 class="text-5xl font-bold mb-4">Platform Security</h1>
+            <p class="text-xl opacity-90 mb-2">BSIT2D - Group 3</p>
+            <p class="opacity-80">Everything you need to know about securing digital platforms</p>
+        </div>
+    </div>
+
+    
+    <div class="max-w-6xl mx-auto px-4 py-12">
+        
+        <div class="mb-8">
+            <div class="tabs-list grid grid-cols-5 gap-2 bg-gray-100 p-1 rounded-lg">
+                <button class="tab-trigger active" data-tab="foundations">Foundations</button>
+                <button class="tab-trigger" data-tab="risk">Risk Management</button>
+                <button class="tab-trigger" data-tab="platform">Platform Architecture</button>
+                <button class="tab-trigger" data-tab="virtualization">Virtualization</button>
+                <button class="tab-trigger" data-tab="human">Human Factor</button>
+            </div>
+        </div>
+
+        <div class="tab-content active" id="foundations">
+            <div class="space-y-6">
+                
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title flex items-center gap-2">
+                            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                            </svg>
+                            Introduction to Platform Security
+                        </h2>
+                    </div>
+                    <div class="card-content space-y-4">
+                        <p>Platform security encompasses the protection of computing platforms from unauthorized access, use, disclosure, disruption, modification, or destruction. It involves implementing comprehensive security measures across hardware, software, and network layers to ensure data integrity, confidentiality, and availability.</p>
+                        <div class="grid md:grid-cols-3 gap-4 mt-4">
+                            <div class="p-4 bg-blue-50 rounded-lg">
+                                <svg class="w-8 h-8 text-blue-600 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                                </svg>
+                                <h4 class="font-medium">Protection</h4>
+                                <p class="text-sm text-gray-600">Safeguarding systems and data</p>
+                            </div>
+                            <div class="p-4 bg-purple-50 rounded-lg">
+                                <svg class="w-8 h-8 text-purple-600 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"></path>
+                                </svg>
+                                <h4 class="font-medium">Multi-layered</h4>
+                                <p class="text-sm text-gray-600">Defense in depth strategy</p>
+                            </div>
+                            <div class="p-4 bg-green-50 rounded-lg">
+                                <svg class="w-8 h-8 text-green-600 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                <h4 class="font-medium">Proactive</h4>
+                                <p class="text-sm text-gray-600">Continuous monitoring & updates</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title flex items-center gap-2">
+                            <svg class="w-6 h-6 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            Importance of Platform Security
+                        </h2>
+                    </div>
+                    <div class="card-content space-y-3">
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 text-green-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            <div>
+                                <h4 class="font-medium">Protects Sensitive Data</h4>
+                                <p class="text-sm text-gray-600">Prevents unauthorized access to personal and business information</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 text-green-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            <div>
+                                <h4 class="font-medium">Maintains Business Continuity</h4>
+                                <p class="text-sm text-gray-600">Ensures systems remain operational and available</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 text-green-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            <div>
+                                <h4 class="font-medium">Builds Trust</h4>
+                                <p class="text-sm text-gray-600">Customers and partners rely on secure platforms</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <svg class="w-5 h-5 text-green-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            <div>
+                                <h4 class="font-medium">Regulatory Compliance</h4>
+                                <p class="text-sm text-gray-600">Meets legal and industry security requirements</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title flex items-center gap-2">
+                            <svg class="w-6 h-6 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
+                            </svg>
+                            Common Threats to Platforms
+                        </h2>
+                    </div>
+                    <div class="card-content">
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="p-4 border-l-4 border-red-500 bg-red-50">
+                                <h4 class="font-medium">Malware</h4>
+                                <p class="text-sm text-gray-600">Viruses, trojans, ransomware, and spyware</p>
+                            </div>
+                            <div class="p-4 border-l-4 border-orange-500 bg-orange-50">
+                                <h4 class="font-medium">Phishing Attacks</h4>
+                                <p class="text-sm text-gray-600">Deceptive emails and websites to steal credentials</p>
+                            </div>
+                            <div class="p-4 border-l-4 border-yellow-500 bg-yellow-50">
+                                <h4 class="font-medium">DDoS Attacks</h4>
+                                <p class="text-sm text-gray-600">Overwhelming systems with traffic</p>
+                            </div>
+                            <div class="p-4 border-l-4 border-purple-500 bg-purple-50">
+                                <h4 class="font-medium">SQL Injection</h4>
+                                <p class="text-sm text-gray-600">Exploiting database vulnerabilities</p>
+                            </div>
+                            <div class="p-4 border-l-4 border-blue-500 bg-blue-50">
+                                <h4 class="font-medium">Zero-Day Exploits</h4>
+                                <p class="text-sm text-gray-600">Attacks on unknown vulnerabilities</p>
+                            </div>
+                            <div class="p-4 border-l-4 border-pink-500 bg-pink-50">
+                                <h4 class="font-medium">Insider Threats</h4>
+                                <p class="text-sm text-gray-600">Malicious or negligent employees</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title flex items-center gap-2">
+                            <svg class="w-6 h-6 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"></path>
+                            </svg>
+                            Layers of Platform Security
+                        </h2>
+                    </div>
+                    <div class="card-content space-y-3">
+                        <div class="p-4 bg-gradient-to-r from-blue-100 to-blue-50 rounded-lg">
+                            <h4 class="font-medium">1. Physical Security</h4>
+                            <p class="text-sm text-gray-600">Hardware protection, secure facilities, access controls</p>
+                        </div>
+                        <div class="p-4 bg-gradient-to-r from-purple-100 to-purple-50 rounded-lg">
+                            <h4 class="font-medium">2. Network Security</h4>
+                            <p class="text-sm text-gray-600">Firewalls, VPNs, intrusion detection systems</p>
+                        </div>
+                        <div class="p-4 bg-gradient-to-r from-pink-100 to-pink-50 rounded-lg">
+                            <h4 class="font-medium">3. Application Security</h4>
+                            <p class="text-sm text-gray-600">Secure coding, input validation, authentication</p>
+                        </div>
+                        <div class="p-4 bg-gradient-to-r from-orange-100 to-orange-50 rounded-lg">
+                            <h4 class="font-medium">4. Data Security</h4>
+                            <p class="text-sm text-gray-600">Encryption, access controls, data loss prevention</p>
+                        </div>
+                        <div class="p-4 bg-gradient-to-r from-green-100 to-green-50 rounded-lg">
+                            <h4 class="font-medium">5. User Security</h4>
+                            <p class="text-sm text-gray-600">Security awareness, training, policies</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">The CIA Triad</h2>
+                        <p class="text-sm text-gray-600 mt-1">The three pillars of information security</p>
+                    </div>
+                    <div class="card-content">
+                        <div class="grid md:grid-cols-3 gap-6">
+                            <div class="text-center p-6 bg-blue-50 rounded-lg">
+                                <svg class="w-12 h-12 text-blue-600 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                                </svg>
+                                <h3 class="font-medium mb-2">Confidentiality</h3>
+                                <p class="text-sm text-gray-600">Ensuring information is accessible only to authorized individuals</p>
+                                <span class="inline-block mt-3 px-3 py-1 bg-blue-200 text-blue-800 text-xs rounded-full">Encryption, Access Control</span>
+                            </div>
+                            <div class="text-center p-6 bg-green-50 rounded-lg">
+                                <svg class="w-12 h-12 text-green-600 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                <h3 class="font-medium mb-2">Integrity</h3>
+                                <p class="text-sm text-gray-600">Maintaining accuracy and completeness of data</p>
+                                <span class="inline-block mt-3 px-3 py-1 bg-green-200 text-green-800 text-xs rounded-full">Hashing, Digital Signatures</span>
+                            </div>
+                            <div class="text-center p-6 bg-purple-50 rounded-lg">
+                                <svg class="w-12 h-12 text-purple-600 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01"></path>
+                                </svg>
+                                <h3 class="font-medium mb-2">Availability</h3>
+                                <p class="text-sm text-gray-600">Ensuring authorized users have access when needed</p>
+                                <span class="inline-block mt-3 px-3 py-1 bg-purple-200 text-purple-800 text-xs rounded-full">Redundancy, Backups</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-content" id="risk" style="display: none;">
+            <div class="space-y-6">
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title flex items-center gap-2">
+                            <svg class="w-6 h-6 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            Risk Management Process
+                        </h2>
+                    </div>
+                    <div class="card-content space-y-4">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-blue-600 text-white flex items-center justify-center flex-shrink-0 font-medium">1</div>
+                            <div>
+                                <h4 class="font-medium">Risk Identification</h4>
+                                <p class="text-sm text-gray-600">Discover and document potential risks to the platform</p>
+                            </div>
+                        </div>
+                        <svg class="w-6 h-6 text-gray-400 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-purple-600 text-white flex items-center justify-center flex-shrink-0 font-medium">2</div>
+                            <div>
+                                <h4 class="font-medium">Risk Assessment</h4>
+                                <p class="text-sm text-gray-600">Analyze likelihood and impact of identified risks</p>
+                            </div>
+                        </div>
+                        <svg class="w-6 h-6 text-gray-400 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-orange-600 text-white flex items-center justify-center flex-shrink-0 font-medium">3</div>
+                            <div>
+                                <h4 class="font-medium">Risk Treatment</h4>
+                                <p class="text-sm text-gray-600">Implement strategies to mitigate, transfer, avoid, or accept risks</p>
+                            </div>
+                        </div>
+                        <svg class="w-6 h-6 text-gray-400 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-green-600 text-white flex items-center justify-center flex-shrink-0 font-medium">4</div>
+                            <div>
+                                <h4 class="font-medium">Risk Monitoring</h4>
+                                <p class="text-sm text-gray-600">Continuously review and update risk management strategies</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Risk Management Terminology</h2>
+                    </div>
+                    <div class="card-content">
+                        <div class="accordion">
+                            <div class="accordion-item">
+                                <button class="accordion-trigger">
+                                    <span>Asset</span>
+                                    <svg class="accordion-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div class="accordion-content">
+                                    <p>Anything of value to the organization (data, hardware, software, personnel)</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-trigger">
+                                    <span>Threat</span>
+                                    <svg class="accordion-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div class="accordion-content">
+                                    <p>Any circumstance or event with potential to harm an information system</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-trigger">
+                                    <span>Vulnerability</span>
+                                    <svg class="accordion-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div class="accordion-content">
+                                    <p>Weakness in a system that can be exploited by a threat</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-trigger">
+                                    <span>Risk</span>
+                                    <svg class="accordion-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div class="accordion-content">
+                                    <p>The potential for loss when a threat exploits a vulnerability (Risk = Threat × Vulnerability × Impact)</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-trigger">
+                                    <span>Impact</span>
+                                    <svg class="accordion-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div class="accordion-content">
+                                    <p>The consequence or damage that occurs when a risk is realized</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-trigger">
+                                    <span>Likelihood</span>
+                                    <svg class="accordion-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div class="accordion-content">
+                                    <p>The probability that a particular threat will exploit a vulnerability</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Risk Assessment</h2>
+                    </div>
+                    <div class="card-content">
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="p-4 bg-blue-50 rounded-lg">
+                                <h4 class="font-medium">Qualitative Assessment</h4>
+                                <p class="text-sm text-gray-600">Uses descriptive terms (High, Medium, Low) to evaluate risks</p>
+                                <ul class="text-sm mt-2 space-y-1">
+                                    <li>• Faster and simpler</li>
+                                    <li>• Subjective analysis</li>
+                                    <li>• Good for initial screening</li>
+                                </ul>
+                            </div>
+                            <div class="p-4 bg-purple-50 rounded-lg">
+                                <h4 class="font-medium">Quantitative Assessment</h4>
+                                <p class="text-sm text-gray-600">Uses numerical values and calculations to measure risks</p>
+                                <ul class="text-sm mt-2 space-y-1">
+                                    <li>• More precise and detailed</li>
+                                    <li>• Objective analysis</li>
+                                    <li>• Requires more data</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Risk Treatment Strategies</h2>
+                    </div>
+                    <div class="card-content">
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="p-4 border-l-4 border-green-500 bg-green-50">
+                                <h4 class="font-medium">Mitigate (Reduce)</h4>
+                                <p class="text-sm text-gray-600">Implement controls to reduce likelihood or impact</p>
+                                <p class="text-sm mt-1">Example: Install antivirus, apply patches</p>
+                            </div>
+                            <div class="p-4 border-l-4 border-blue-500 bg-blue-50">
+                                <h4 class="font-medium">Transfer</h4>
+                                <p class="text-sm text-gray-600">Shift the risk to a third party</p>
+                                <p class="text-sm mt-1">Example: Buy insurance, outsource</p>
+                            </div>
+                            <div class="p-4 border-l-4 border-orange-500 bg-orange-50">
+                                <h4 class="font-medium">Avoid</h4>
+                                <p class="text-sm text-gray-600">Eliminate the activity that creates the risk</p>
+                                <p class="text-sm mt-1">Example: Discontinue vulnerable service</p>
+                            </div>
+                            <div class="p-4 border-l-4 border-purple-500 bg-purple-50">
+                                <h4 class="font-medium">Accept</h4>
+                                <p class="text-sm text-gray-600">Acknowledge the risk and take no action</p>
+                                <p class="text-sm mt-1">Example: Low-impact, low-likelihood risks</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Common Cybersecurity Attacks</h2>
+                    </div>
+                    <div class="card-content space-y-3">
+                        <div class="p-3 bg-red-50 rounded-lg border-l-4 border-red-500">
+                            <h4 class="font-medium">Ransomware</h4>
+                            <p class="text-sm text-gray-600">Encrypts data and demands payment for decryption</p>
+                        </div>
+                        <div class="p-3 bg-orange-50 rounded-lg border-l-4 border-orange-500">
+                            <h4 class="font-medium">Man-in-the-Middle (MitM)</h4>
+                            <p class="text-sm text-gray-600">Intercepts communication between two parties</p>
+                        </div>
+                        <div class="p-3 bg-yellow-50 rounded-lg border-l-4 border-yellow-500">
+                            <h4 class="font-medium">Brute Force Attack</h4>
+                            <p class="text-sm text-gray-600">Systematically tries all possible password combinations</p>
+                        </div>
+                        <div class="p-3 bg-green-50 rounded-lg border-l-4 border-green-500">
+                            <h4 class="font-medium">Cross-Site Scripting (XSS)</h4>
+                            <p class="text-sm text-gray-600">Injects malicious scripts into web applications</p>
+                        </div>
+                        <div class="p-3 bg-blue-50 rounded-lg border-l-4 border-blue-500">
+                            <h4 class="font-medium">Password Attack</h4>
+                            <p class="text-sm text-gray-600">Dictionary attacks, credential stuffing, keylogging</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-content" id="platform" style="display: none;">
+            <div class="space-y-6">
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title flex items-center gap-2">
+                            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"></path>
+                            </svg>
+                            Platform Architecture
+                        </h2>
+                    </div>
+                    <div class="card-content">
+                        <p class="mb-4">Platform architecture refers to the fundamental structure and organization of a computing platform, including its hardware, software components, and their interactions.</p>
+                        <div class="space-y-3">
+                            <div class="p-4 bg-blue-50 rounded-lg">
+                                <h4>Hardware Layer</h4>
+                                <p class="text-sm text-gray-600">CPU, memory, storage devices, network interfaces</p>
+                            </div>
+                            <div class="p-4 bg-purple-50 rounded-lg">
+                                <h4>Firmware Layer</h4>
+                                <p class="text-sm text-gray-600">BIOS/UEFI, embedded system software</p>
+                            </div>
+                            <div class="p-4 bg-pink-50 rounded-lg">
+                                <h4>Operating System Layer</h4>
+                                <p class="text-sm text-gray-600">Kernel, device drivers, system services</p>
+                            </div>
+                            <div class="p-4 bg-orange-50 rounded-lg">
+                                <h4>Application Layer</h4>
+                                <p class="text-sm text-gray-600">User applications, middleware, runtime environments</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title flex items-center gap-2">
+                            <svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                            </svg>
+                            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                            Mobile vs Desktop Platforms
+                        </h2>
+                    </div>
+                    <div class="card-content">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="space-y-3">
+                                <div class="flex items-center gap-2 mb-3">
+                                    <svg class="w-8 h-8 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                                    </svg>
+                                    <h3>Mobile Platforms</h3>
+                                </div>
+                                <div class="space-y-2">
+                                    <div class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-green-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                        <p class="text-sm">ARM-based processors</p>
+                                    </div>
+                                    <div class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-green-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                        <p class="text-sm">Touch-based interfaces</p>
+                                    </div>
+                                    <div class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-green-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                        <p class="text-sm">App sandboxing by default</p>
+                                    </div>
+                                    <div class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-green-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                        <p class="text-sm">Biometric authentication</p>
+                                    </div>
+                                    <div class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-green-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                        <p class="text-sm">Limited resources, power-efficient</p>
+                                    </div>
+                                    <div class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-green-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                        <p class="text-sm">Cellular + WiFi connectivity</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="space-y-3">
+                                <div class="flex items-center gap-2 mb-3">
+                                    <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                    </svg>
+                                    <h3>Desktop Platforms</h3>
+                                </div>
+                                <div class="space-y-2">
+                                    <div class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-blue-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                        <p class="text-sm">x86/x64 processors</p>
+                                    </div>
+                                    <div class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-blue-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                        <p class="text-sm">Keyboard and mouse input</p>
+                                    </div>
+                                    <div class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-blue-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                        <p class="text-sm">Full system access possible</p>
+                                    </div>
+                                    <div class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-blue-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                        <p class="text-sm">Traditional password/MFA</p>
+                                    </div>
+                                    <div class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-blue-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                        <p class="text-sm">More powerful, more energy</p>
+                                    </div>
+                                    <div class="flex items-start gap-2">
+                                        <svg class="w-4 h-4 text-blue-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                        </svg>
+                                        <p class="text-sm">Ethernet + WiFi connectivity</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title flex items-center gap-2">
+                            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path>
+                            </svg>
+                            Cloud and Virtualization
+                        </h2>
+                    </div>
+                    <div class="card-content space-y-4">
+                        <div>
+                            <h4>Cloud Computing</h4>
+                            <p class="text-sm text-gray-600 mb-3">Delivery of computing services over the internet, including servers, storage, databases, networking, software, and analytics.</p>
+                            <div class="grid md:grid-cols-3 gap-3">
+                                <div class="p-3 bg-blue-50 rounded-lg text-center">
+                                    <h4 class="text-sm">IaaS</h4>
+                                    <p class="text-xs text-gray-600">Infrastructure as a Service</p>
+                                </div>
+                                <div class="p-3 bg-purple-50 rounded-lg text-center">
+                                    <h4 class="text-sm">PaaS</h4>
+                                    <p class="text-xs text-gray-600">Platform as a Service</p>
+                                </div>
+                                <div class="p-3 bg-pink-50 rounded-lg text-center">
+                                    <h4 class="text-sm">SaaS</h4>
+                                    <p class="text-xs text-gray-600">Software as a Service</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <h4>Virtualization</h4>
+                            <p class="text-sm text-gray-600">Technology that creates virtual versions of physical computing resources, allowing multiple operating systems to run on a single physical machine.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title flex items-center gap-2">
+                            <svg class="w-6 h-6 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
+                            </svg>
+                            Platform Attack Surfaces
+                        </h2>
+                    </div>
+                    <div class="card-content">
+                        <p class="mb-4 text-sm text-gray-600">Attack surface refers to all possible entry points where an unauthorized user can try to enter or extract data from the platform.</p>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="p-4 bg-red-50 rounded-lg">
+                                <h4>Network Attack Surface</h4>
+                                <p class="text-sm text-gray-600">Open ports, network protocols, wireless access points</p>
+                            </div>
+                            <div class="p-4 bg-orange-50 rounded-lg">
+                                <h4>Physical Attack Surface</h4>
+                                <p class="text-sm text-gray-600">USB ports, physical access to devices, stolen hardware</p>
+                            </div>
+                            <div class="p-4 bg-yellow-50 rounded-lg">
+                                <h4>Software Attack Surface</h4>
+                                <p class="text-sm text-gray-600">Applications, services, APIs, outdated software</p>
+                            </div>
+                            <div class="p-4 bg-pink-50 rounded-lg">
+                                <h4>Human Attack Surface</h4>
+                                <p class="text-sm text-gray-600">Social engineering, phishing, insider threats</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Trusted Platform Module (TPM)</h2>
+                    </div>
+                    <div class="card-content space-y-3">
+                        <p>A specialized hardware chip on the motherboard that provides cryptographic functions and secure storage for encryption keys, passwords, and digital certificates.</p>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="p-4 bg-blue-50 rounded-lg">
+                                <h4>Key Features</h4>
+                                <ul class="text-sm space-y-1 mt-2">
+                                    <li>• Secure crypto processor</li>
+                                    <li>• Hardware-based security</li>
+                                    <li>• Tamper-resistant</li>
+                                    <li>• Platform authentication</li>
+                                </ul>
+                            </div>
+                            <div class="p-4 bg-green-50 rounded-lg">
+                                <h4>Use Cases</h4>
+                                <ul class="text-sm space-y-1 mt-2">
+                                    <li>• BitLocker encryption</li>
+                                    <li>• Secure Boot</li>
+                                    <li>• Password protection</li>
+                                    <li>• Digital rights management</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">UEFI and Chain of Trust</h2>
+                    </div>
+                    <div class="card-content space-y-4">
+                        <div>
+                            <h4>UEFI (Unified Extensible Firmware Interface)</h4>
+                            <p class="text-sm text-gray-600">Modern replacement for BIOS that provides enhanced security features including Secure Boot.</p>
+                        </div>
+                        <div>
+                            <h4>Chain of Trust</h4>
+                            <p class="text-sm text-gray-600 mb-3">A security mechanism where each component verifies the next component before execution, creating a trusted boot process from firmware to operating system.</p>
+                            <div class="space-y-2">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-8 h-8 rounded-full bg-blue-600 text-white flex items-center justify-center flex-shrink-0 text-sm">1</div>
+                                    <p class="text-sm">UEFI firmware verified</p>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <div class="w-8 h-8 rounded-full bg-purple-600 text-white flex items-center justify-center flex-shrink-0 text-sm">2</div>
+                                    <p class="text-sm">Bootloader verified by UEFI</p>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <div class="w-8 h-8 rounded-full bg-pink-600 text-white flex items-center justify-center flex-shrink-0 text-sm">3</div>
+                                    <p class="text-sm">OS kernel verified by bootloader</p>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <div class="w-8 h-8 rounded-full bg-orange-600 text-white flex items-center justify-center flex-shrink-0 text-sm">4</div>
+                                    <p class="text-sm">Drivers verified by OS</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-content" id="virtualization" style="display: none;">
+            <div class="space-y-6">
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title flex items-center gap-2">
+                            <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01"></path>
+                            </svg>
+                            Virtualization Hypervisors
+                        </h2>
+                    </div>
+                    <div class="card-content space-y-4">
+                        <p>A hypervisor is software that creates and runs virtual machines (VMs) by abstracting the physical hardware and allocating resources to each VM.</p>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="p-4 bg-blue-50 rounded-lg border-2 border-blue-200">
+                                <h4>Type 1 - Bare Metal</h4>
+                                <p class="text-sm text-gray-600 mb-3">Runs directly on hardware</p>
+                                <ul class="text-sm space-y-1">
+                                    <li>• VMware ESXi</li>
+                                    <li>• Microsoft Hyper-V</li>
+                                    <li>• Xen</li>
+                                    <li>• KVM</li>
+                                </ul>
+                                <span class="inline-block mt-3 px-3 py-1 bg-blue-200 text-blue-800 text-xs rounded-full">Better Performance</span>
+                            </div>
+                            <div class="p-4 bg-purple-50 rounded-lg border-2 border-purple-200">
+                                <h4>Type 2 - Hosted</h4>
+                                <p class="text-sm text-gray-600 mb-3">Runs on host operating system</p>
+                                <ul class="text-sm space-y-1">
+                                    <li>• VMware Workstation</li>
+                                    <li>• Oracle VirtualBox</li>
+                                    <li>• Parallels Desktop</li>
+                                    <li>• QEMU</li>
+                                </ul>
+                                <span class="inline-block mt-3 px-3 py-1 bg-purple-200 text-purple-800 text-xs rounded-full">Easier Setup</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Benefits of Virtualization</h2>
+                    </div>
+                    <div class="card-content">
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-green-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                <div>
+                                    <h4>Resource Optimization</h4>
+                                    <p class="text-sm text-gray-600">Better utilization of physical hardware</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-green-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                <div>
+                                    <h4>Cost Reduction</h4>
+                                    <p class="text-sm text-gray-600">Fewer physical servers needed</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-green-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                <div>
+                                    <h4>Isolation</h4>
+                                    <p class="text-sm text-gray-600">VMs run independently from each other</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-green-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                <div>
+                                    <h4>Flexibility</h4>
+                                    <p class="text-sm text-gray-600">Easy to create, clone, and migrate VMs</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-green-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                <div>
+                                    <h4>Disaster Recovery</h4>
+                                    <p class="text-sm text-gray-600">Quick snapshots and backups</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <svg class="w-5 h-5 text-green-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                                <div>
+                                    <h4>Testing Environments</h4>
+                                    <p class="text-sm text-gray-600">Safe sandbox for development</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title flex items-center gap-2">
+                            <svg class="w-6 h-6 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
+                            </svg>
+                            Virtualization Security Risks
+                        </h2>
+                    </div>
+                    <div class="card-content">
+                        <div class="space-y-3">
+                            <div class="p-4 bg-red-50 rounded-lg border-l-4 border-red-500">
+                                <h4>VM Escape</h4>
+                                <p class="text-sm text-gray-600">Attacker breaks out of VM to access host system or other VMs</p>
+                            </div>
+                            <div class="p-4 bg-orange-50 rounded-lg border-l-4 border-orange-500">
+                                <h4>Hypervisor Vulnerabilities</h4>
+                                <p class="text-sm text-gray-600">Security flaws in the hypervisor can compromise all VMs</p>
+                            </div>
+                            <div class="p-4 bg-yellow-50 rounded-lg border-l-4 border-yellow-500">
+                                <h4>VM Sprawl</h4>
+                                <p class="text-sm text-gray-600">Uncontrolled proliferation of VMs leading to security gaps</p>
+                            </div>
+                            <div class="p-4 bg-pink-50 rounded-lg border-l-4 border-pink-500">
+                                <h4>Snapshot Vulnerabilities</h4>
+                                <p class="text-sm text-gray-600">Old snapshots may contain outdated, vulnerable software</p>
+                            </div>
+                            <div class="p-4 bg-purple-50 rounded-lg border-l-4 border-purple-500">
+                                <h4>Resource Exhaustion</h4>
+                                <p class="text-sm text-gray-600">One VM consuming excessive resources affects others</p>
+                            </div>
+                            <div class="p-4 bg-blue-50 rounded-lg border-l-4 border-blue-500">
+                                <h4>Inter-VM Attacks</h4>
+                                <p class="text-sm text-gray-600">Compromised VM attacking other VMs on same host</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">VM Isolation and Security</h2>
+                    </div>
+                    <div class="card-content space-y-4">
+                        <p>VM isolation ensures that virtual machines remain separate and secure from each other, preventing unauthorized access and limiting the impact of security breaches.</p>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="p-4 bg-blue-50 rounded-lg">
+                                <h4>Isolation Techniques</h4>
+                                <ul class="text-sm space-y-2 mt-2">
+                                    <li>• Hardware-assisted virtualization</li>
+                                    <li>• Separate virtual networks</li>
+                                    <li>• Resource quotas and limits</li>
+                                    <li>• Memory isolation</li>
+                                    <li>• CPU scheduling isolation</li>
+                                </ul>
+                            </div>
+                            <div class="p-4 bg-green-50 rounded-lg">
+                                <h4>Security Best Practices</h4>
+                                <ul class="text-sm space-y-2 mt-2">
+                                    <li>• Keep hypervisor updated</li>
+                                    <li>• Implement network segmentation</li>
+                                    <li>• Use encryption for VM storage</li>
+                                    <li>• Regular security audits</li>
+                                    <li>• Minimize VM-to-VM communication</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-content" id="human" style="display: none;">
+            <div class="space-y-6">
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title flex items-center gap-2">
+                            <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                            </svg>
+                            The Human Factor in Cybersecurity
+                        </h2>
+                    </div>
+                    <div class="card-content space-y-4">
+                        <p>Humans are often considered the weakest link in cybersecurity. Even with strong technical controls, human error, negligence, or social engineering can compromise security.</p>
+                        <div class="grid md:grid-cols-3 gap-4">
+                            <div class="p-4 bg-red-50 rounded-lg text-center">
+                                <h4>95%</h4>
+                                <p class="text-sm text-gray-600">Of cybersecurity breaches involve human error</p>
+                            </div>
+                            <div class="p-4 bg-orange-50 rounded-lg text-center">
+                                <h4>Weak Link</h4>
+                                <p class="text-sm text-gray-600">Attackers target people, not just technology</p>
+                            </div>
+                            <div class="p-4 bg-green-50 rounded-lg text-center">
+                                <h4>Training</h4>
+                                <p class="text-sm text-gray-600">Regular awareness programs reduce risk</p>
+                            </div>
+                        </div>
+                        <div class="mt-4">
+                            <h4 class="mb-3">Common Human-Related Risks</h4>
+                            <div class="space-y-2">
+                                <div class="flex items-start gap-2">
+                                    <svg class="w-4 h-4 text-red-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                    <p class="text-sm">Clicking on phishing links</p>
+                                </div>
+                                <div class="flex items-start gap-2">
+                                    <svg class="w-4 h-4 text-red-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                    <p class="text-sm">Using weak or reused passwords</p>
+                                </div>
+                                <div class="flex items-start gap-2">
+                                    <svg class="w-4 h-4 text-red-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                    <p class="text-sm">Falling for social engineering tactics</p>
+                                </div>
+                                <div class="flex items-start gap-2">
+                                    <svg class="w-4 h-4 text-red-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                    <p class="text-sm">Improper handling of sensitive data</p>
+                                </div>
+                                <div class="flex items-start gap-2">
+                                    <svg class="w-4 h-4 text-red-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                    </svg>
+                                    <p class="text-sm">Neglecting software updates</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card" style="border-color: #fecaca; background-color: #fef2f2;">
+                    <div class="card-header" style="background-color: #fef2f2;">
+                        <h2 class="card-title flex items-center gap-2">
+                            <svg class="w-6 h-6 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
+                            </svg>
+                            Notable Attack: Medusa Ransomware (Philippines)
+                        </h2>
+                        <p class="text-sm text-gray-600 mt-1">A significant cybersecurity incident in the Philippines</p>
+                    </div>
+                    <div class="card-content space-y-3">
+                        <div class="p-4 bg-white rounded-lg">
+                            <h4>What is Medusa Ransomware?</h4>
+                            <p class="text-sm text-gray-600 mt-2">Medusa is a ransomware-as-a-service (RaaS) operation that encrypts victims' data and demands payment for decryption. It has targeted organizations in the Philippines, including government agencies and private companies.</p>
+                        </div>
+                        <div class="p-4 bg-white rounded-lg">
+                            <h4>Impact on Filipino Organizations</h4>
+                            <ul class="text-sm space-y-2 mt-2">
+                                <li>• Data encryption and system lockouts</li>
+                                <li>• Service disruptions and downtime</li>
+                                <li>• Financial losses from ransom payments</li>
+                                <li>• Reputation damage and loss of trust</li>
+                                <li>• Potential data exposure and leaks</li>
+                            </ul>
+                        </div>
+                        <div class="p-4 bg-white rounded-lg">
+                            <h4>Key Lessons</h4>
+                            <ul class="text-sm space-y-2 mt-2">
+                                <li>✓ Implement regular data backups</li>
+                                <li>✓ Keep systems and software updated</li>
+                                <li>✓ Train employees on phishing awareness</li>
+                                <li>✓ Use multi-factor authentication</li>
+                                <li>✓ Have an incident response plan</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title">Possible Impact to Members/Users</h2>
+                    </div>
+                    <div class="card-content">
+                        <div class="space-y-3">
+                            <div class="p-4 bg-red-50 rounded-lg">
+                                <h4>Financial Impact</h4>
+                                <p class="text-sm text-gray-600">Identity theft, unauthorized transactions, credit card fraud, ransom payments</p>
+                            </div>
+                            <div class="p-4 bg-orange-50 rounded-lg">
+                                <h4>Privacy Impact</h4>
+                                <p class="text-sm text-gray-600">Personal data exposure, loss of confidential information, privacy violations</p>
+                            </div>
+                            <div class="p-4 bg-yellow-50 rounded-lg">
+                                <h4>Operational Impact</h4>
+                                <p class="text-sm text-gray-600">Service disruptions, inability to access accounts, system downtime</p>
+                            </div>
+                            <div class="p-4 bg-purple-50 rounded-lg">
+                                <h4>Reputational Impact</h4>
+                                <p class="text-sm text-gray-600">Loss of trust in the organization, damaged brand reputation</p>
+                            </div>
+                            <div class="p-4 bg-blue-50 rounded-lg">
+                                <h4>Legal Impact</h4>
+                                <p class="text-sm text-gray-600">Regulatory fines, legal liabilities, compliance violations</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title flex items-center gap-2">
+                            <svg class="w-6 h-6 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                            Types of Phishing
+                        </h2>
+                    </div>
+                    <div class="card-content">
+                        <div class="accordion">
+                            <div class="accordion-item">
+                                <button class="accordion-trigger">
+                                    <span>Email Phishing</span>
+                                    <svg class="accordion-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div class="accordion-content">
+                                    <p>Mass emails sent to many users, pretending to be from legitimate organizations. Often contains malicious links or attachments requesting sensitive information.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-trigger">
+                                    <span>Spear Phishing</span>
+                                    <svg class="accordion-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div class="accordion-content">
+                                    <p>Targeted attacks aimed at specific individuals or organizations. Highly personalized using information about the victim to appear more legitimate.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-trigger">
+                                    <span>Whaling</span>
+                                    <svg class="accordion-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div class="accordion-content">
+                                    <p>Phishing attacks targeting high-profile individuals like executives, CEOs, or senior management. Often involves fake business emails or legal threats.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-trigger">
+                                    <span>Smishing (SMS Phishing)</span>
+                                    <svg class="accordion-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div class="accordion-content">
+                                    <p>Phishing conducted via text messages. Often includes urgent messages claiming to be from banks, delivery services, or government agencies with malicious links.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-trigger">
+                                    <span>Vishing (Voice Phishing)</span>
+                                    <svg class="accordion-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div class="accordion-content">
+                                    <p>Phone-based phishing where attackers call victims pretending to be from legitimate organizations to trick them into revealing sensitive information.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-trigger">
+                                    <span>Clone Phishing</span>
+                                    <svg class="accordion-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div class="accordion-content">
+                                    <p>Attackers create a nearly identical copy of a legitimate email previously sent, replacing legitimate links with malicious ones.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-trigger">
+                                    <span>Pharming</span>
+                                    <svg class="accordion-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div class="accordion-content">
+                                    <p>Redirecting users from legitimate websites to fake ones without their knowledge, often through DNS poisoning or malicious code.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <button class="accordion-trigger">
+                                    <span>Business Email Compromise (BEC)</span>
+                                    <svg class="accordion-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div class="accordion-content">
+                                    <p>Attackers impersonate business executives or vendors to trick employees into transferring money or revealing confidential information.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h2 class="card-title flex items-center gap-2">
+                            <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
+                            </svg>
+                            Security Awareness Best Practices
+                        </h2>
+                    </div>
+                    <div class="card-content">
+                        <div class="space-y-3">
+                            <div class="p-4 bg-green-50 rounded-lg border-l-4 border-green-500">
+                                <h4>Think Before You Click</h4>
+                                <p class="text-sm text-gray-600">Verify sender identity, check URLs, and be suspicious of urgent requests</p>
+                            </div>
+                            <div class="p-4 bg-blue-50 rounded-lg border-l-4 border-blue-500">
+                                <h4>Use Strong, Unique Passwords</h4>
+                                <p class="text-sm text-gray-600">Create complex passwords and use a password manager; enable MFA everywhere</p>
+                            </div>
+                            <div class="p-4 bg-purple-50 rounded-lg border-l-4 border-purple-500">
+                                <h4>Keep Software Updated</h4>
+                                <p class="text-sm text-gray-600">Regularly update OS, applications, and security software to patch vulnerabilities</p>
+                            </div>
+                            <div class="p-4 bg-orange-50 rounded-lg border-l-4 border-orange-500">
+                                <h4>Verify Requests</h4>
+                                <p class="text-sm text-gray-600">Contact the organization directly using official channels if something seems suspicious</p>
+                            </div>
+                            <div class="p-4 bg-pink-50 rounded-lg border-l-4 border-pink-500">
+                                <h4>Report Suspicious Activity</h4>
+                                <p class="text-sm text-gray-600">Immediately report phishing attempts and security incidents to IT security team</p>
+                            </div>
+                            <div class="p-4 bg-yellow-50 rounded-lg border-l-4 border-yellow-500">
+                                <h4>Secure Your Devices</h4>
+                                <p class="text-sm text-gray-600">Use screen locks, encryption, and be cautious on public WiFi networks</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-gray-100 py-8 px-4 mt-12">
+        <div class="max-w-6xl mx-auto text-center">
+            <svg class="w-12 h-12 mx-auto mb-4 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+            </svg>
+            <h3 class="font-medium">Platform Security Study Guide</h3>
+            <p class="text-sm text-gray-600 mt-2">BSIT - Comprehensive coverage of platform security topics</p>
+            <p class="text-xs text-gray-500 mt-4">Stay vigilant, stay secure!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
